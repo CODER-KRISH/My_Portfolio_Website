@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+
+/* BASE STYLES */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "inter", sans-serif;
+    background-color: #e8f0f7;
+}
+
+
+/* NORMAL STYLES */
+
+.header {
+    background-color: black;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+.header_content {
+    /* height: auto; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 30px;
+    padding: 10px 0;
+    flex-wrap: wrap;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 20%;
+}
+
+.logo_image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 5vh;
+    width: 100%;
+    color: white;
+    font-size: 2.7vw;
+    /* Make font size responsive */
+    font-weight: 700;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.nav_list {
+    display: flex;
+    column-gap: 40px;
+}
+
+.nav_link {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 18px;
+    transition: all 0.2s;
+}
+
+.nav_link:hover {
+    color: rgba(255, 255, 255, 2);
+}
+
+.active {
+    color: rgba(255, 255, 255, 2);
+}
+
+.main_part {
+    /* max-width: 1200px; */
+    width: 100%;
+    /* margin: 0 auto; */
+    /* padding: 0 30px; */
+}
+
+.section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section:nth-child(1) {
+    background: rebeccapurple;
+}
+
+.section:nth-child(2) {
+    background: bisque;
+}
+
+.section:nth-child(3) {
+    background: gold;
+}
+
+.section:nth-child(4) {
+    background: salmon;
+}
+
+.heading {
+    font-size: 150px;
+}
+
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .header_content {
+        justify-content: center;
+        flex-direction: column;
+        /* stack vertically */
+        /* align-items: flex-start; */
+        margin: 0 15px;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .logo_image {
+        height: 7vh;
+        font-size: 2.5em;
+        margin-bottom: 10px;
+        width: 100%;
+        text-align: left;
+    }
+
+    .nav_list {
+        height: 34px;
+        /* flex-direction: column; */
+        row-gap: 10px;
+        width: 100%;
+    }
+
+    .nav_link {
+        font-size: 18px;
+    }
+
+    .heading {
+        font-size: 50px;
+    }
+}
