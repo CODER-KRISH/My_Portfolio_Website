@@ -6,40 +6,293 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>KRISH Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
     <script defer src="script.js"></script>
 </head>
 
 <body>
     <header class="header">
-        <div class="header_content">
-            <a href="#home" class="logo"><h1 class="logo_image">KRISH'S SPOT</h1></a>
+        <div class="header-content">
+            <a href="#home" class="logo">
+                <h1 class="logo-image">KRISH PRAJAPATI</h1>
+            </a>
 
-            <nav class="nav">
-                <ul class="nav_list">
-                    <li class="nav_items"><a href="#home" class="nav_link active">Home</a></li>
-                    <li class="nav_items"><a href="#projects" class="nav_link">Projects</a></li>
-                    <li class="nav_items"><a href="#about" class="nav_link">About</a></li>
-                    <li class="nav_items"><a href="#contact" class="nav_link">Contact</a></li>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <nav class="nav-links active" id="navLinks">
+                <ul class="nav-list">
+                    <li class="nav-items active"><a href="#home" class="nav-link active">Home</a></li>
+                    <li class="nav-items"><a href="#projects" class="nav-link">Projects</a></li>
+                    <li class="nav-items"><a href="#education" class="nav-link">Education</a></li>
+                    <li class="nav-items"><a href="#skills" class="nav-link">Skills</a></li>
+                    <li class="nav-items"><a href="#contact" class="nav-link">Contact</a></li>
                 </ul>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/krishprajapati/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.instagram.com/krrishp_" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+                    <a href="https://github.com/CODER-KRISH" target="_blank"><i class="fab fa-github"></i></a>
+
+                </div>
             </nav>
         </div>
     </header>
 
-    <main class="main_part">
-        <section class="section" id="home">
-            <h2 class="heading">Home</h2>
+    <main class="main-part">
+
+        <section id="home" class="home-section section">
+            <div class="home-section-content">
+                <div class="image-section">
+                    <img src="img/img.avif" alt="img">
+                </div>
+                <div class="description-section">
+                    <h2 class="heading-description">My Role</h2>
+                    <p>As a dedicated and detail-oriented developer, I bring a strong foundation in software
+                        development, problem-solving, and logical thinking to every project I undertake. My role
+                        involves designing, developing, and maintaining efficient and scalable applications while
+                        ensuring high-quality coding standards. I actively collaborate with cross-functional teams to
+                        deliver innovative solutions, optimize system performance, and contribute to continuous
+                        improvement efforts. With a strong work ethic and a passion for learning new technologies, I
+                        strive to deliver impactful digital experiences that align with both user needs and
+                        organizational goals. I actively collaborate with cross-functional teams to
+                        deliver innovative solutions, optimize system performance, and contribute to continuous
+                        improvement efforts. With a strong work ethic and a passion for learning new technologies, I
+                        strive to deliver impactful digital experiences that align with both user needs and
+                        organizational goals.</p>
+                    <div class="button-section">
+                        <button id="my-resume" class="btnDesign1" style="margin-right: 20px;">My Resume</button>
+                    </div>
+                </div>
+            </div>
+            <!-- <h2 class="heading" style="opacity: 0.09;">Home</h2> -->
         </section>
 
-        <section class="section" id="projects">
-            <h2 class="heading">Projects</h2>
+        <section id="projects" class="project-section section">
+            <h1>My Projects</h1>
+
+            <div class="projects-container">
+
+                <div class="project-items" id="project-one">
+                    <div class="title">
+                        <h2 style="text-align: center; margin-bottom: 10px;">E-Commerce Website</h2>
+                    </div>
+                    <div class="project-image">
+                        <img src="img/caraEcom.png" alt="">
+                    </div>
+                    <div class="project-description">
+                        <a href="https://cara-new-ecomm.netlify.app/" target="_blank"><button>View Project</button></a>
+                        <a href="#"><button>About Project</button></a>
+                    </div>
+                </div>
+
+                <div class="project-items" id="project-two">
+                    <h2 style="text-align: center; margin-bottom: 10px;">Color Choosing</h2>
+                    <div class="project-image">
+                        <img src="img/colorChoose.png" alt="img">
+                    </div>
+                    <div class="project-description">
+                        <a href="https://choose-the-color.netlify.app/" target="_blank"><button>View
+                                Project</button></a>
+                        <a href="#"><button>About Project</button></a>
+                    </div>
+                </div>
+
+                <div class="project-items">
+                    <h2 style="text-align: center; margin-bottom: 10px;">Project Title</h2>
+                    <div class="project-image">
+                        <img src="img/img.avif" alt="">
+                    </div>
+                    <div class="project-description">
+                        <a href="#"><button>View Project</button></a>
+                        <a href="#"><button>About Project</button></a>
+                    </div>
+                </div>
+
+                <div class="project-items">
+                    <h2 style="text-align: center; margin-bottom: 10px;">Project Title</h2>
+                    <div class="project-image">
+                        <img src="img/img.avif" alt="">
+                    </div>
+                    <div class="project-description">
+                        <a href="#"><button>View Project</button></a>
+                        <a href="#"><button>About Project</button></a>
+                    </div>
+                </div>
+
+                <div class="project-items">
+                    <h2 style="text-align: center; margin-bottom: 10px;">Project Title</h2>
+                    <div class="project-image">
+                        <img src="img/img.avif" alt="">
+                    </div>
+                    <div class="project-description">
+                        <a href="#"><button>View Project</button></a>
+                        <a href="#"><button>About Project</button></a>
+                    </div>
+                </div>
+
+                <div class="project-items">
+                    <h2 style="text-align: center; margin-bottom: 10px;">Project Title</h2>
+                    <div class="project-image">
+                        <img src="img/img.avif" alt="">
+                    </div>
+                    <div class="project-description">
+                        <a href="#"><button>View Project</button></a>
+                        <a href="#"><button>About Project</button></a>
+                    </div>
+                </div>
+
+            </div>
         </section>
 
-        <section class="section" id="about">
-            <h2 class="heading">About</h2>
+        <section id="education" class="education-section section">
+
+            <h1>Education</h1>
+
+            <div class="education-section-content">
+
+                <div class="my-education">
+
+                    <div class="title-and-description">
+                        <p>My education has been a journey of learning and Development about creative Ideas. Here are
+                            the details of my acadamic background</p>
+                    </div>
+
+                    <div class="education-content">
+
+                        <div id="education-one" class="educations">
+
+                            <div class="img-and-title-section">
+
+                                <div class="image-logo">
+                                    <img src="img/college.jpeg" alt="img">
+                                </div>
+
+                                <div class="title-section">
+                                    <h3>Bachlor Of Engineering (B.Tech)</h3>
+                                    <h4>Information Technology</h4>
+                                    <h5>Government Engineering College, Gandhinagar and Gujarat Technological University
+                                    </h5>
+                                    <h5>September 2022 - April 2026</h5>
+                                </div>
+
+                            </div>
+
+                            <div class="education-description-section">
+
+                                <div class="education-grade">
+                                    <h4>CGPA: 6.87</h4>
+                                </div>
+                                <div class="education-description">
+                                    <p>I am currently in the 7th semester of my B.Tech degree in Information Technology.
+                                        Throughout my course, I’ve gained a solid understanding of core IT subjects like
+                                        programming, databases, networking, cybersecurity, and web development. I’ve
+                                        also worked on several practical projects, including building a personal
+                                        portfolio website, developing a simple machine learning model using the Titanic
+                                        dataset, and creating small-scale applications using HTML, CSS, JavaScript, and
+                                        Python. These experiences have helped me strengthen both my technical and
+                                        problem-solving skills, and I’m continuously exploring new technologies to stay
+                                        updated with the industry.</p>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div id="education-two" class="educations">
+
+                            <div class="img-and-title-section">
+
+                                <div class="image-logo">
+                                    <img src="img/high_school.jpg" alt="img">
+                                </div>
+
+                                <div class="title-section">
+                                    <h3>Gujarat Secondary and Higher Secondary Education Board</h3>
+                                    <h4>12th Standard - Science Stream with PCM</h4>
+                                    <h5>S R Public School</h5>
+                                    <h5>March 2022</h5>
+                                </div>
+
+                            </div>
+
+                            <div class="education-description-section">
+
+                                <div class="education-grade">
+                                    <h4>Percentile: 90.47%</h4>
+                                </div>
+                                <div class="education-description">
+                                    <p>I have completed my 12th standard in the Science stream with core subjects
+                                        including Mathematics, Physics, and Chemistry. Throughout these years, I gained
+                                        a deeper understanding of scientific principles and analytical thinking. I
+                                        particularly enjoyed solving mathematical problems and exploring how physics
+                                        explains real-world phenomena. Chemistry also helped me appreciate the reactions
+                                        and structures that form the basis of technologies. This journey not only
+                                        strengthened my curiosity for how things work but also shaped my interest in
+                                        technical world. The knowledge and mindset I developed during this time laid a
+                                        strong foundation for pursuing my B.Tech degree in Information Technology, where
+                                        I could further apply and expand these skills.</p>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div id="education-three" class="educations">
+
+                            <div class="img-and-title-section">
+
+                                <div class="image-logo">
+                                    <img src="img/high_school.jpg" alt="img">
+                                </div>
+
+                                <div class="title-section">
+                                    <h3>Gujarat Secondary Education Board</h3>
+                                    <h4>10th Standard</h4>
+                                    <h5>S R Public School</h5>
+                                    <h5>March 2020</h5>
+                                </div>
+
+                            </div>
+
+                            <div class="education-description-section">
+
+                                <div class="education-grade">
+                                    <h4>Percentile: 97.36%</h4>
+                                </div>
+                                <div class="education-description">
+                                    <p>I completed my 10th standard with a strong academic focus on all major subjects,
+                                        including Science, Mathematics, and English. This stage of my education helped
+                                        me build the basic concepts that shaped my learning approach moving forward. I
+                                        developed an interest in technology and problem-solving, especially through
+                                        science experiments and math exercises that encouraged logical thinking. It was
+                                        during this time that I became more curious about computers and how they work,
+                                        which later motivated me to choose the Science stream in higher secondary
+                                        education. Overall, my 10th standard played an important role in laying the
+                                        groundwork for my interest in the IT field.</p>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
         </section>
-        
-        <section class="section" id="contact">
-            <h2 class="heading">Contact</h2>
+
+        <section id="skills" class="skills-section section">
+            <h1>My Skills</h1>
+        </section>
+
+        <section id="contact" class="contact-section section">
+            <h2 class="heading" style="opacity: 0.09;">Contact</h2>
         </section>
     </main>
 </body>
