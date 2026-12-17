@@ -106,4 +106,4 @@ This portfolio website is intended **for education and learning purposes only**.
 
 - GitHub: https://github.com/CODER-KRISH
 - LinkedIn: https://www.linkedin.com/in/krishprajapati/
-- Instagram: https://www.instagram.com/krrishp_
+- Instagram: https://www.instagram.com/krrrishp_
